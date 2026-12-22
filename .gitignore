@@ -1,0 +1,4 @@
+node_modules/
+.wrangler/
+.player-codes.json
+.admin-code

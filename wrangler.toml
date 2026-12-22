@@ -1,0 +1,12 @@
+name = "muse-vs-instinct-arena"
+main = "src/worker.js"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "muse-vs-instinct-arena"
+database_id = "27979ef7-1e97-43ff-a1a7-2e56115193a3"
+
+[ai]
+binding = "AI"
